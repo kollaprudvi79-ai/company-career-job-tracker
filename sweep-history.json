@@ -47,24 +47,16 @@
  {
   "sweep": 24,
   "date": "2026-11-29",
-  "time": "11:37",
-  "startTime": "2026-11-29T11:37:42.399Z",
-  "endTime": "2026-11-29T11:38:48.506Z",
-  "durationMin": 1,
-  "boardsChecked": 584,
-  "boardsOk": 550,
-  "newJobs": 2,
-  "totalJobs": 4240,
-  "fitJobs": 77,
+  "time": "11:41",
+  "startTime": "2026-11-29T11:41:44.773Z",
+  "endTime": "2026-11-29T11:43:47.274Z",
+  "durationMin": 2,
+  "boardsChecked": 1026,
+  "boardsOk": 989,
+  "newJobs": 0,
+  "totalJobs": 4256,
+  "fitJobs": 74,
   "universityJobs": 0,
   "nonProfitJobs": 0
- },
- {
-  "sweep": "2026-11-29T11:38:09.693995+00:00",
-  "newJobs": 3,
-  "universityJobs": 15,
-  "nonprofitJobs": 192,
-  "totalJobs": 6649,
-  "boards": 1741
  }
 ]
