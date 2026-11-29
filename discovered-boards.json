@@ -165,7 +165,7 @@
   "token": "factset.wd108.myworkdayjobs.com/factset/factsetcareers"
  },
  {
-  "company": "Search results | Trane Technologies",
+  "company": "Trane Technologies",
   "type": "workday",
   "token": "tranetechnologies.wd12.myworkdayjobs.com/tranetechnologies/trane_technologies_careers"
  },
@@ -3058,5 +3058,115 @@
   "company": "Tokyo Electron",
   "type": "workday",
   "token": "tel.wd3.myworkdayjobs.com/tel/tel-careers"
+ },
+ {
+  "company": "Semperis",
+  "type": "ashby",
+  "token": "semperis"
+ },
+ {
+  "company": "Slash",
+  "type": "ashby",
+  "token": "slash-financial"
+ },
+ {
+  "company": "Matter Labs",
+  "type": "ashby",
+  "token": "matter-labs"
+ },
+ {
+  "company": "Arista Networks",
+  "type": "smartrecruiters",
+  "token": "aristanetworks"
+ },
+ {
+  "company": "Stedi",
+  "type": "ashby",
+  "token": "stedi"
+ },
+ {
+  "company": "Pendo",
+  "type": "greenhouse",
+  "token": "pendo"
+ },
+ {
+  "company": "Unity Technologies",
+  "type": "workday",
+  "token": "unitytech.wd1.myworkdayjobs.com/unitytech/unity"
+ },
+ {
+  "company": "Halcyon",
+  "type": "greenhouse",
+  "token": "halcyon"
+ },
+ {
+  "company": "Airalo",
+  "type": "lever",
+  "token": "airalo"
+ },
+ {
+  "company": "Rakuten Tech in Europe",
+  "type": "workday",
+  "token": "rakuten.wd1.myworkdayjobs.com/rakuten/rakutenamericas"
+ },
+ {
+  "company": "Q2 Holdings",
+  "type": "workday",
+  "token": "q2ebanking.wd5.myworkdayjobs.com/q2ebanking/q2"
+ },
+ {
+  "company": "Branch",
+  "type": "ashby",
+  "token": "branchinsurance"
+ },
+ {
+  "company": "Mind Robotics",
+  "type": "ashby",
+  "token": "mindrobotics"
+ },
+ {
+  "company": "Taptap Send",
+  "type": "ashby",
+  "token": "taptapsend"
+ },
+ {
+  "company": "OpusClip",
+  "type": "ashby",
+  "token": "opusclip"
+ },
+ {
+  "company": "Underdog",
+  "type": "greenhouse",
+  "token": "underdog"
+ },
+ {
+  "company": "SPS Commerce",
+  "type": "workday",
+  "token": "spscommerce.wd108.myworkdayjobs.com/spscommerce/sps"
+ },
+ {
+  "company": "Texas A&M University",
+  "type": "workday",
+  "token": "tamus.wd1.myworkdayjobs.com/tamus/tamu_external"
+ },
+ {
+  "company": "Chewy",
+  "type": "workday",
+  "token": "chewy.wd5.myworkdayjobs.com/chewy/external"
+ },
+ {
+  "company": "Workiva",
+  "type": "workday",
+  "token": "workiva.wd503.myworkdayjobs.com/workiva/careers"
+ },
+ {
+  "company": "3M",
+  "type": "workday",
+  "token": "3m.wd1.myworkdayjobs.com/3m/search"
+ },
+ {
+  "company": "Icertis",
+  "type": "oracle",
+  "token": "iaaviz.fa.ocs.oraclecloud.com/cx_1"
  }
 ]
