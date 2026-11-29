@@ -77,15 +77,15 @@
  {
   "sweep": 32,
   "date": "2026-11-29",
-  "time": "15:40",
-  "startTime": "2026-11-29T15:40:03.275Z",
-  "endTime": "2026-11-29T15:41:10.547Z",
+  "time": "15:41",
+  "startTime": "2026-11-29T15:41:28.790Z",
+  "endTime": "2026-11-29T15:42:45.274Z",
   "durationMin": 1,
-  "boardsChecked": 605,
-  "boardsOk": 571,
+  "boardsChecked": 600,
+  "boardsOk": 566,
   "newJobs": 0,
   "totalJobs": 4240,
-  "fitJobs": 75,
+  "fitJobs": 76,
   "universityJobs": 0,
   "nonProfitJobs": 0
  }
