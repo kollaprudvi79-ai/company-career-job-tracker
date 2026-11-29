@@ -120,11 +120,6 @@
   "token": "binti"
  },
  {
-  "company": "BIO",
-  "type": "ashby",
-  "token": "bio"
- },
- {
   "company": "Bitvavo",
   "type": "ashby",
   "token": "bitvavo"
@@ -403,11 +398,6 @@
   "company": "Falconer",
   "type": "ashby",
   "token": "falconer"
- },
- {
-  "company": "Featherless AI",
-  "type": "ashby",
-  "token": "featherlessai"
  },
  {
   "company": "Fieldguide",
