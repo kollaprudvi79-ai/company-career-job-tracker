@@ -13,5 +13,35 @@
   "fitJobs": 77,
   "universityJobs": 0,
   "nonProfitJobs": 0
+ },
+ {
+  "sweep": 16,
+  "date": "2026-11-29",
+  "time": "07:41",
+  "startTime": "2026-11-29T07:41:06.367Z",
+  "endTime": "2026-11-29T07:42:10.827Z",
+  "durationMin": 1,
+  "boardsChecked": 589,
+  "boardsOk": 555,
+  "newJobs": 0,
+  "totalJobs": 4238,
+  "fitJobs": 77,
+  "universityJobs": 0,
+  "nonProfitJobs": 0
+ },
+ {
+  "sweep": 20,
+  "date": "2026-11-29",
+  "time": "09:38",
+  "startTime": "2026-11-29T09:38:17.265Z",
+  "endTime": "2026-11-29T09:39:28.627Z",
+  "durationMin": 1,
+  "boardsChecked": 607,
+  "boardsOk": 571,
+  "newJobs": 0,
+  "totalJobs": 4238,
+  "fitJobs": 77,
+  "universityJobs": 0,
+  "nonProfitJobs": 0
  }
 ]
