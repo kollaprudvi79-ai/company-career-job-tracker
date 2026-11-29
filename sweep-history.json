@@ -1,1 +1,70 @@
-[{"sweep": "2026-11-29T11:38:09.693995+00:00", "newJobs": 3, "universityJobs": 15, "nonprofitJobs": 192, "totalJobs": 6649, "boards": 1741}]
+[
+ {
+  "sweep": 12,
+  "date": "2026-11-29",
+  "time": "05:42",
+  "startTime": "2026-11-29T05:42:58.398Z",
+  "endTime": "2026-11-29T05:43:52.708Z",
+  "durationMin": 1,
+  "boardsChecked": 447,
+  "boardsOk": 412,
+  "newJobs": 0,
+  "totalJobs": 4238,
+  "fitJobs": 77,
+  "universityJobs": 0,
+  "nonProfitJobs": 0
+ },
+ {
+  "sweep": 16,
+  "date": "2026-11-29",
+  "time": "07:41",
+  "startTime": "2026-11-29T07:41:06.367Z",
+  "endTime": "2026-11-29T07:42:10.827Z",
+  "durationMin": 1,
+  "boardsChecked": 589,
+  "boardsOk": 555,
+  "newJobs": 0,
+  "totalJobs": 4238,
+  "fitJobs": 77,
+  "universityJobs": 0,
+  "nonProfitJobs": 0
+ },
+ {
+  "sweep": 20,
+  "date": "2026-11-29",
+  "time": "09:43",
+  "startTime": "2026-11-29T09:43:01.448Z",
+  "endTime": "2026-11-29T09:44:14.368Z",
+  "durationMin": 1,
+  "boardsChecked": 593,
+  "boardsOk": 555,
+  "newJobs": 0,
+  "totalJobs": 4240,
+  "fitJobs": 77,
+  "universityJobs": 0,
+  "nonProfitJobs": 0
+ },
+ {
+  "sweep": 24,
+  "date": "2026-11-29",
+  "time": "11:37",
+  "startTime": "2026-11-29T11:37:42.399Z",
+  "endTime": "2026-11-29T11:38:48.506Z",
+  "durationMin": 1,
+  "boardsChecked": 584,
+  "boardsOk": 550,
+  "newJobs": 2,
+  "totalJobs": 4240,
+  "fitJobs": 77,
+  "universityJobs": 0,
+  "nonProfitJobs": 0
+ },
+ {
+  "sweep": "2026-11-29T11:38:09.693995+00:00",
+  "newJobs": 3,
+  "universityJobs": 15,
+  "nonprofitJobs": 192,
+  "totalJobs": 6649,
+  "boards": 1741
+ }
+]
