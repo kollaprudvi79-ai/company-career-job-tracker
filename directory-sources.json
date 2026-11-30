@@ -4240,11 +4240,6 @@
   "token": "antenna"
  },
  {
-  "company": "Atria Physician Practice New York PC",
-  "type": "workable",
-  "token": "atria-health"
- },
- {
   "company": "Avalore, LLC",
   "type": "workable",
   "token": "avalore"
@@ -4608,11 +4603,6 @@
   "company": "One Park Financial",
   "type": "workable",
   "token": "one-park-financial"
- },
- {
-  "company": "PRODYNA",
-  "type": "workable",
-  "token": "prodyna"
  },
  {
   "company": "Public Group",
@@ -4988,11 +4978,6 @@
   "company": "CA Business Digital",
   "type": "teamtailor",
   "token": "cabusinessdigital"
- },
- {
-  "company": "Centra Technology",
-  "type": "teamtailor",
-  "token": "centra"
  },
  {
   "company": "Codento",
