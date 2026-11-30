@@ -1,1 +1,17 @@
-[{"sweep": "2026-11-30T02:34:48.429515+00:00", "newJobs": 6, "universityJobs": 15, "nonprofitJobs": 191, "totalJobs": 6742, "boards": 1739}]
+[
+ {
+  "sweep": 8,
+  "date": "2026-11-30",
+  "time": "03:42",
+  "startTime": "2026-11-30T03:42:49.505Z",
+  "endTime": "2026-11-30T03:44:48.561Z",
+  "durationMin": 2,
+  "boardsChecked": 1017,
+  "boardsOk": 980,
+  "newJobs": 103,
+  "totalJobs": 4202,
+  "fitJobs": 71,
+  "universityJobs": 0,
+  "nonProfitJobs": 0
+ }
+]
