@@ -223,5 +223,20 @@
   "fitJobs": 69,
   "universityJobs": 0,
   "nonProfitJobs": 0
+ },
+ {
+  "sweep": 40,
+  "date": "2026-12-01",
+  "time": "19:37",
+  "startTime": "2026-12-01T19:37:50.061Z",
+  "endTime": "2026-12-01T19:38:53.291Z",
+  "durationMin": 1,
+  "boardsChecked": 441,
+  "boardsOk": 404,
+  "newJobs": 4,
+  "totalJobs": 4110,
+  "fitJobs": 70,
+  "universityJobs": 0,
+  "nonProfitJobs": 0
  }
 ]
