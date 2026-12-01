@@ -595,11 +595,6 @@
   "token": "latentlabs"
  },
  {
-  "company": "Leavitt Group",
-  "type": "ashby",
-  "token": "leavitt"
- },
- {
   "company": "Legora AB",
   "type": "ashby",
   "token": "legora"
@@ -663,11 +658,6 @@
   "company": "Mapbox",
   "type": "ashby",
   "token": "mapbox"
- },
- {
-  "company": "Marketing Architects",
-  "type": "ashby",
-  "token": "markarch"
  },
  {
   "company": "Mento",
@@ -983,11 +973,6 @@
   "company": "Rillet",
   "type": "ashby",
   "token": "rillet"
- },
- {
-  "company": "Roboflow",
-  "type": "ashby",
-  "token": "roboflow"
  },
  {
   "company": "Rogo",
@@ -1503,11 +1488,6 @@
   "company": "AST SpaceMobile",
   "type": "greenhouse",
   "token": "astspacemobile"
- },
- {
-  "company": "Athletics - Baseball Operations",
-  "type": "greenhouse",
-  "token": "athleticsbaseballops"
  },
  {
   "company": "Atomic Machines",
@@ -2215,11 +2195,6 @@
   "token": "honor"
  },
  {
-  "company": "HP IQ",
-  "type": "greenhouse",
-  "token": "hpiq"
- },
- {
   "company": "Hudl",
   "type": "greenhouse",
   "token": "hudl"
@@ -2580,11 +2555,6 @@
   "token": "omadahealth"
  },
  {
-  "company": "OnBoard",
-  "type": "greenhouse",
-  "token": "onboardmeetings"
- },
- {
   "company": "OpenEye",
   "type": "greenhouse",
   "token": "openeye"
@@ -2698,11 +2668,6 @@
   "company": "Praxent",
   "type": "greenhouse",
   "token": "praxent"
- },
- {
-  "company": "Process Street",
-  "type": "greenhouse",
-  "token": "processstreet"
  },
  {
   "company": "Profluent",
@@ -3013,11 +2978,6 @@
   "company": "The Nuclear Company",
   "type": "greenhouse",
   "token": "thenuclearcompany"
- },
- {
-  "company": "The Quality Group",
-  "type": "greenhouse",
-  "token": "thequalitygroupgmbh2"
  },
  {
   "company": "The Quality Group GmbH",
@@ -3540,11 +3500,6 @@
   "token": "mactores"
  },
  {
-  "company": "Magna Legal Services",
-  "type": "lever",
-  "token": "magnals"
- },
- {
   "company": "Magnet Forensics",
   "type": "lever",
   "token": "magnetforensics"
@@ -3830,11 +3785,6 @@
   "token": "attentionarc"
  },
  {
-  "company": "AvePoint",
-  "type": "greenhouse",
-  "token": "avepoint"
- },
- {
   "company": "The Predictive Index",
   "type": "greenhouse",
   "token": "predictiveindex"
@@ -4023,11 +3973,6 @@
   "company": "ePayPolicy",
   "type": "ashby",
   "token": "epay-policy"
- },
- {
-  "company": "Espresso AI",
-  "type": "ashby",
-  "token": "espresso"
  },
  {
   "company": "AGI, Inc.",
@@ -5310,11 +5255,6 @@
   "token": "bankdata"
  },
  {
-  "company": "Astek Sweden AB",
-  "type": "teamtailor",
-  "token": "astekswedenab"
- },
- {
   "company": "Atecna",
   "type": "teamtailor",
   "token": "atecna"
@@ -5438,11 +5378,6 @@
   "company": "Visual Components",
   "type": "personio",
   "token": "visual-components"
- },
- {
-  "company": "ass",
-  "type": "personio",
-  "token": "ass"
  },
  {
   "company": "cas",
@@ -5805,11 +5740,6 @@
   "token": "cfocussoftware"
  },
  {
-  "company": "CG Infinity",
-  "type": "jazzhr",
-  "token": "cginfinity"
- },
- {
   "company": "ClearNote Health",
   "type": "jazzhr",
   "token": "clearnotehealth"
@@ -6105,11 +6035,6 @@
   "token": "totalsoft"
  },
  {
-  "company": "Verbit",
-  "type": "jazzhr",
-  "token": "verbitsoftwareltd"
- },
- {
   "company": "vistrada",
   "type": "jazzhr",
   "token": "vistrada"
@@ -6158,11 +6083,6 @@
   "company": "Data Society",
   "type": "jazzhr",
   "token": "datasociety"
- },
- {
-  "company": "iQmetrix",
-  "type": "jazzhr",
-  "token": "iqmetrix"
  },
  {
   "company": "smartcat",
@@ -6555,11 +6475,6 @@
   "token": "uscareers-gildan.icims.com"
  },
  {
-  "company": "bcore",
-  "type": "icims",
-  "token": "careers-explore.icims.com"
- },
- {
   "company": "Unavailable",
   "type": "icims",
   "token": "careers-ftidefense.icims.com"
@@ -6695,11 +6610,6 @@
   "token": "careers-menarinigroup.icims.com"
  },
  {
-  "company": "Affinius Capital",
-  "type": "icims",
-  "token": "careers-affiniuscapital.icims.com"
- },
- {
   "company": "Applied Systems Canada",
   "type": "icims",
   "token": "canada-appliedsystems.icims.com"
@@ -6808,11 +6718,6 @@
   "company": "billtrust",
   "type": "greenhouse",
   "token": "billtrust"
- },
- {
-  "company": "bseglobal",
-  "type": "greenhouse",
-  "token": "bseglobal"
  },
  {
   "company": "careportalinc",
@@ -6928,11 +6833,6 @@
   "company": "techquarter",
   "type": "lever",
   "token": "techquarter"
- },
- {
-  "company": "Aptos",
-  "type": "workday",
-  "token": "aptos.wd108.myworkdayjobs.com/aptos/revionics"
  },
  {
   "company": "Desjardins",
