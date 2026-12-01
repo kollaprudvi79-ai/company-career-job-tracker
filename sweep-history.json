@@ -227,15 +227,15 @@
  {
   "sweep": 40,
   "date": "2026-12-01",
-  "time": "19:40",
-  "startTime": "2026-12-01T19:40:59.136Z",
-  "endTime": "2026-12-01T19:42:03.301Z",
+  "time": "19:42",
+  "startTime": "2026-12-01T19:42:18.117Z",
+  "endTime": "2026-12-01T19:43:31.934Z",
   "durationMin": 1,
-  "boardsChecked": 443,
-  "boardsOk": 404,
-  "newJobs": 1,
-  "totalJobs": 4110,
-  "fitJobs": 70,
+  "boardsChecked": 586,
+  "boardsOk": 545,
+  "newJobs": 2,
+  "totalJobs": 4117,
+  "fitJobs": 71,
   "universityJobs": 0,
   "nonProfitJobs": 0
  }

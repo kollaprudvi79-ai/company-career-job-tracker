@@ -1,8 +1,8 @@
 {
   "nextOffset": 112,
-  "updatedAt": "2026-12-01T19:42:03.242Z",
+  "updatedAt": "2026-12-01T19:43:31.882Z",
   "batchSize": 12000,
-  "discovered": 443,
+  "discovered": 586,
   "lastDeepSweep": "2026-10-07T16:46:43.249Z",
-  "rotationIdx": 7
+  "rotationIdx": 8
 }
