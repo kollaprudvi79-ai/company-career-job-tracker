@@ -265,11 +265,6 @@
   "token": "ctgt"
  },
  {
-  "company": "cursor",
-  "type": "ashby",
-  "token": "cursor"
- },
- {
   "company": "DatologyAI",
   "type": "ashby",
   "token": "datologyai"
@@ -745,11 +740,6 @@
   "token": "novellia"
  },
  {
-  "company": "NOX METALS",
-  "type": "ashby",
-  "token": "nox-metals"
- },
- {
   "company": "Nubank",
   "type": "ashby",
   "token": "nubank"
@@ -1213,11 +1203,6 @@
   "company": "Verse Medical",
   "type": "ashby",
   "token": "versemedical"
- },
- {
-  "company": "Vertice",
-  "type": "ashby",
-  "token": "vertice"
  },
  {
   "company": "Vesta Innovations Inc.",
@@ -3150,11 +3135,6 @@
   "token": "wrike"
  },
  {
-  "company": "xAI",
-  "type": "greenhouse",
-  "token": "xai"
- },
- {
   "company": "Xaira Therapeutics",
   "type": "greenhouse",
   "token": "xairatherapeutics"
@@ -4105,11 +4085,6 @@
   "token": "kos.ai"
  },
  {
-  "company": "Kraken",
-  "type": "ashby",
-  "token": "kraken.com"
- },
- {
   "company": "Videa",
   "type": "ashby",
   "token": "videa.ai"
@@ -4920,11 +4895,6 @@
   "token": "edzagroup"
  },
  {
-  "company": "Embark Studios",
-  "type": "teamtailor",
-  "token": "embarkstudios"
- },
- {
   "company": "ERNI Philippines",
   "type": "teamtailor",
   "token": "ernicareersph"
@@ -5125,11 +5095,6 @@
   "token": "swanio"
  },
  {
-  "company": "Talent CRIT",
-  "type": "teamtailor",
-  "token": "groupecrit-demo-demo-reseau"
- },
- {
   "company": "TeamViewer Germany GmbH",
   "type": "teamtailor",
   "token": "teamviewer"
@@ -5228,11 +5193,6 @@
   "company": "Owen",
   "type": "teamtailor",
   "token": "owen"
- },
- {
-  "company": "Puntonet S.A.",
-  "type": "teamtailor",
-  "token": "puntonet"
  },
  {
   "company": "Astormueller",
@@ -6105,19 +6065,9 @@
   "token": "accenture.wd103.myworkdayjobs.com/accenture/avanadecareers"
  },
  {
-  "company": "Sun Life (Experienced)",
-  "type": "workday",
-  "token": "sunlife.wd3.myworkdayjobs.com/sunlife/experienced"
- },
- {
   "company": "Norwegian Cruise Line Holdings (NCLH) (NCL Shoreside Careers)",
   "type": "workday",
   "token": "nclh.wd108.myworkdayjobs.com/nclh/ncl_shoreside_careers"
- },
- {
-  "company": "McKesson (CoverMyMeds External Careers)",
-  "type": "workday",
-  "token": "mckesson.wd3.myworkdayjobs.com/mckesson/covermymeds_external_careers"
  },
  {
   "company": "McKesson (Sourcer On Req)",
@@ -6155,11 +6105,6 @@
   "token": "freseniusglobal.wd3.myworkdayjobs.com/freseniusglobal/linkedin"
  },
  {
-  "company": "Finastra",
-  "type": "workday",
-  "token": "finastra.wd3.myworkdayjobs.com/finastra/finc"
- },
- {
   "company": "TRUMPF Graduates and Professionals (TRUMPF Students)",
   "type": "workday",
   "token": "trumpf.wd3.myworkdayjobs.com/trumpf/trumpf_students"
@@ -6168,11 +6113,6 @@
   "company": "Turo",
   "type": "workday",
   "token": "turo.wd12.myworkdayjobs.com/turo/turo_careers"
- },
- {
-  "company": "FWD",
-  "type": "workday",
-  "token": "fwd.wd3.myworkdayjobs.com/fwd/fwdcareersite"
  },
  {
   "company": "Galileo Global Education",
@@ -6193,11 +6133,6 @@
   "company": "Illuminate USA",
   "type": "workday",
   "token": "illuminateusa.wd503.myworkdayjobs.com/illuminateusa/illuminate_careers"
- },
- {
-  "company": "Infobip",
-  "type": "workday",
-  "token": "infobip.wd3.myworkdayjobs.com/infobip/infobipcareers"
  },
  {
   "company": "ING",
@@ -6225,11 +6160,6 @@
   "token": "livenation.wd503.myworkdayjobs.com/livenation/lnexternalsite"
  },
  {
-  "company": "Lseg",
-  "type": "workday",
-  "token": "lseg.wd3.myworkdayjobs.com/lseg/careers"
- },
- {
   "company": "McKesson",
   "type": "workday",
   "token": "mckesson.wd3.myworkdayjobs.com/mckesson/external_careers"
@@ -6255,19 +6185,9 @@
   "token": "radiancetech.wd12.myworkdayjobs.com/radiancetech/radiance_external"
  },
  {
-  "company": "Razer",
-  "type": "workday",
-  "token": "razer.wd3.myworkdayjobs.com/razer/careers"
- },
- {
   "company": "RELX",
   "type": "workday",
   "token": "relx.wd3.myworkdayjobs.com/relx/relx"
- },
- {
-  "company": "Resmed",
-  "type": "workday",
-  "token": "resmed.wd3.myworkdayjobs.com/resmed/resmed_external_careers"
  },
  {
   "company": "Risepoint",
@@ -6508,11 +6428,6 @@
   "company": "Arthur D. Little",
   "type": "icims",
   "token": "careers-adlittle.icims.com"
- },
- {
-  "company": "Xerox",
-  "type": "icims",
-  "token": "careers-esinc.icims.com"
  },
  {
   "company": "Milbank LLP",
@@ -6815,34 +6730,9 @@
   "token": "gxs.wd3.myworkdayjobs.com/gxs/gx_bank"
  },
  {
-  "company": "Harriscomputer",
-  "type": "workday",
-  "token": "harriscomputer.wd3.myworkdayjobs.com/harriscomputer/gbs"
- },
- {
   "company": "Hempel",
   "type": "workday",
   "token": "hempel.wd3.myworkdayjobs.com/hempel/careersnolink"
- },
- {
-  "company": "Maxine",
-  "type": "workday",
-  "token": "maxine.wd3.myworkdayjobs.com/maxine/maxis-early-careers"
- },
- {
-  "company": "Msamlin",
-  "type": "workday",
-  "token": "msamlin.wd3.myworkdayjobs.com/msamlin/msigeuropecareers"
- },
- {
-  "company": "Nadara",
-  "type": "workday",
-  "token": "nadara.wd3.myworkdayjobs.com/nadara/external"
- },
- {
-  "company": "Phcgroup",
-  "type": "workday",
-  "token": "phcgroup.wd3.myworkdayjobs.com/phcgroup/epredia_careers"
  },
  {
   "company": "Starfish",
@@ -7193,11 +7083,6 @@
   "company": "Iterable",
   "token": "iterable",
   "type": "ashby"
- },
- {
-  "company": "Homeward",
-  "token": "homeward",
-  "type": "greenhouse"
  },
  {
   "company": "Public.com",
