@@ -1,1 +1,47 @@
-[{"sweep": "2026-12-01T23:32:01.676652+00:00", "newJobs": 82, "universityJobs": 16, "nonprofitJobs": 183, "totalJobs": 6558, "boards": 1707}]
+[
+ {
+  "sweep": 48,
+  "date": "2026-12-01",
+  "time": "23:46",
+  "startTime": "2026-12-01T23:46:33.955Z",
+  "endTime": "2026-12-01T23:47:43.004Z",
+  "durationMin": 1,
+  "boardsChecked": 588,
+  "boardsOk": 551,
+  "newJobs": 2,
+  "totalJobs": 4053,
+  "fitJobs": 76,
+  "universityJobs": 0,
+  "nonProfitJobs": 0
+ },
+ {
+  "sweep": 4,
+  "date": "2026-12-02",
+  "time": "01:43",
+  "startTime": "2026-12-02T01:43:06.718Z",
+  "endTime": "2026-12-02T01:44:00.302Z",
+  "durationMin": 1,
+  "boardsChecked": 444,
+  "boardsOk": 409,
+  "newJobs": 0,
+  "totalJobs": 4048,
+  "fitJobs": 73,
+  "universityJobs": 0,
+  "nonProfitJobs": 0
+ },
+ {
+  "sweep": 8,
+  "date": "2026-12-02",
+  "time": "03:37",
+  "startTime": "2026-12-02T03:37:47.436Z",
+  "endTime": "2026-12-02T03:38:52.732Z",
+  "durationMin": 1,
+  "boardsChecked": 593,
+  "boardsOk": 555,
+  "newJobs": 15,
+  "totalJobs": 4071,
+  "fitJobs": 75,
+  "universityJobs": 0,
+  "nonProfitJobs": 0
+ }
+]
