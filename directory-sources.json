@@ -1315,11 +1315,6 @@
   "token": "able"
  },
  {
-  "company": "aCommerce",
-  "type": "greenhouse",
-  "token": "acommerce"
- },
- {
   "company": "Adyen",
   "type": "greenhouse",
   "token": "adyen"
@@ -3545,11 +3540,6 @@
   "token": "qloo"
  },
  {
-  "company": "Reinventing Geospatial, Inc. (RGi)",
-  "type": "lever",
-  "token": "rgi"
- },
- {
   "company": "Reply",
   "type": "lever",
   "token": "reply"
@@ -4713,11 +4703,6 @@
   "company": "Legna Software",
   "type": "breezy",
   "token": "legna-software"
- },
- {
-  "company": "Matrix Design Group",
-  "type": "breezy",
-  "token": "matrix-design-group"
  },
  {
   "company": "NETSEA Technologies",
@@ -6070,11 +6055,6 @@
   "token": "nclh.wd108.myworkdayjobs.com/nclh/ncl_shoreside_careers"
  },
  {
-  "company": "McKesson (Sourcer On Req)",
-  "type": "workday",
-  "token": "mckesson.wd3.myworkdayjobs.com/mckesson/sourcer_on_req"
- },
- {
   "company": "Pax8Inc",
   "type": "workday",
   "token": "pax8inc.wd12.myworkdayjobs.com/pax8inc/pax8careers"
@@ -6085,29 +6065,14 @@
   "token": "dynata.wd108.myworkdayjobs.com/dynata/careers"
  },
  {
-  "company": "Lgt (Linkonly)",
-  "type": "workday",
-  "token": "lgt.wd3.myworkdayjobs.com/lgt/linkonly"
- },
- {
   "company": "Litera",
   "type": "workday",
   "token": "litera.wd12.myworkdayjobs.com/litera/litera_careers"
  },
  {
-  "company": "Electrolux Group",
-  "type": "workday",
-  "token": "electrolux.wd3.myworkdayjobs.com/electrolux/electroluxcareersite"
- },
- {
   "company": "Freseniusglobal (Linkedin)",
   "type": "workday",
   "token": "freseniusglobal.wd3.myworkdayjobs.com/freseniusglobal/linkedin"
- },
- {
-  "company": "TRUMPF Graduates and Professionals (TRUMPF Students)",
-  "type": "workday",
-  "token": "trumpf.wd3.myworkdayjobs.com/trumpf/trumpf_students"
  },
  {
   "company": "Turo",
@@ -6203,11 +6168,6 @@
   "company": "Roquette",
   "type": "workday",
   "token": "roquette.wd3.myworkdayjobs.com/roquette/external"
- },
- {
-  "company": "SBM",
-  "type": "workday",
-  "token": "sbmmanagement.wd108.myworkdayjobs.com/sbmmanagement/sbm"
  },
  {
   "company": "Sggovterp",
@@ -6710,11 +6670,6 @@
   "token": "directsupply.wd501.myworkdayjobs.com/directsupply/direct-supply-careers"
  },
  {
-  "company": "Essc",
-  "type": "workday",
-  "token": "essc.wd501.myworkdayjobs.com/essc/essc_careers"
- },
- {
   "company": "Esswd",
   "type": "workday",
   "token": "esswd.wd501.myworkdayjobs.com/esswd/external"
@@ -6723,16 +6678,6 @@
   "company": "Groundswell",
   "type": "workday",
   "token": "groundswell.wd12.myworkdayjobs.com/groundswell/groundswell"
- },
- {
-  "company": "Gxs",
-  "type": "workday",
-  "token": "gxs.wd3.myworkdayjobs.com/gxs/gx_bank"
- },
- {
-  "company": "Hempel",
-  "type": "workday",
-  "token": "hempel.wd3.myworkdayjobs.com/hempel/careersnolink"
  },
  {
   "company": "Starfish",
@@ -6895,11 +6840,6 @@
   "token": "surge-ai"
  },
  {
-  "company": "Dandelion Health",
-  "type": "ashby",
-  "token": "dandelionhealth"
- },
- {
   "company": "Newton Research",
   "type": "greenhouse",
   "token": "newtonresearch"
@@ -7015,11 +6955,6 @@
   "type": "greenhouse"
  },
  {
-  "company": "Privia Health",
-  "token": "priviahealth",
-  "type": "smartrecruiters"
- },
- {
   "company": "Hex",
   "token": "hex",
   "type": "ashby"
@@ -7068,11 +7003,6 @@
   "company": "Hopper",
   "token": "hopper",
   "type": "ashby"
- },
- {
-  "company": "ModernLoop",
-  "token": "modernloop",
-  "type": "smartrecruiters"
  },
  {
   "company": "ConcertAI",
