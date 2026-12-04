@@ -1390,11 +1390,6 @@
   "token": "anthropic"
  },
  {
-  "company": "Apollo.io",
-  "type": "greenhouse",
-  "token": "apolloio"
- },
- {
   "company": "Appian Corporation",
   "type": "greenhouse",
   "token": "appian"
@@ -1698,11 +1693,6 @@
   "company": "Compass Health Center",
   "type": "greenhouse",
   "token": "compasshealthcenter"
- },
- {
-  "company": "CompuNet, Inc.",
-  "type": "greenhouse",
-  "token": "compunetinc"
  },
  {
   "company": "Convera",
@@ -5265,11 +5255,6 @@
   "token": "synapticon"
  },
  {
-  "company": "Visual Components",
-  "type": "personio",
-  "token": "visual-components"
- },
- {
   "company": "cas",
   "type": "personio",
   "token": "cas"
@@ -6040,11 +6025,6 @@
   "token": "nclh.wd108.myworkdayjobs.com/nclh/ncl_shoreside_careers"
  },
  {
-  "company": "Dynata",
-  "type": "workday",
-  "token": "dynata.wd108.myworkdayjobs.com/dynata/careers"
- },
- {
   "company": "Freseniusglobal (Linkedin)",
   "type": "workday",
   "token": "freseniusglobal.wd3.myworkdayjobs.com/freseniusglobal/linkedin"
@@ -6170,266 +6150,6 @@
   "token": "trinitylifesciences.wd108.myworkdayjobs.com/trinitylifesciences/trinity"
  },
  {
-  "company": "AIT Worldwide Logistics, Inc",
-  "type": "icims",
-  "token": "emea-external-aitworldwide.icims.com"
- },
- {
-  "company": "StoneX",
-  "type": "icims",
-  "token": "english-stonex.icims.com"
- },
- {
-  "company": "MSCI Inc.",
-  "type": "icims",
-  "token": "globalcareers-msci.icims.com"
- },
- {
-  "company": "NetImpact Strategies Inc.",
-  "type": "icims",
-  "token": "careers-netimpactstrategies.icims.com"
- },
- {
-  "company": "EverWatch",
-  "type": "icims",
-  "token": "everwatch-everwatchsolutions.icims.com"
- },
- {
-  "company": "AAA Life Insurance Company",
-  "type": "icims",
-  "token": "careers-aaalife.icims.com"
- },
- {
-  "company": "All Native Group",
-  "type": "icims",
-  "token": "careers-allnativegroup.icims.com"
- },
- {
-  "company": "Steel Dynamics, Inc.",
-  "type": "icims",
-  "token": "careers-aluminumdynamics.icims.com"
- },
- {
-  "company": "Applied Systems, Inc.",
-  "type": "icims",
-  "token": "careers-appliedsystems.icims.com"
- },
- {
-  "company": "Touro University",
-  "type": "icims",
-  "token": "nymccareers-touro.icims.com"
- },
- {
-  "company": "Joy Baking Group",
-  "type": "icims",
-  "token": "careers-joybakinggroup.icims.com"
- },
- {
-  "company": "Berkley",
-  "type": "icims",
-  "token": "careers-berkley.icims.com"
- },
- {
-  "company": "Central Health",
-  "type": "icims",
-  "token": "communitycare-centralhealth.icims.com"
- },
- {
-  "company": "Central Health",
-  "type": "icims",
-  "token": "careers-centralhealth.icims.com"
- },
- {
-  "company": "Collaboration Betters The World",
-  "type": "icims",
-  "token": "careers-collaborationbetterstheworld.icims.com"
- },
- {
-  "company": "Collaboration Betters The World",
-  "type": "icims",
-  "token": "careers-collaborationbetterstheworldvi.icims.com"
- },
- {
-  "company": "Cotiviti",
-  "type": "icims",
-  "token": "careers-cotiviti.icims.com"
- },
- {
-  "company": "Gildan Activewear Inc.",
-  "type": "icims",
-  "token": "uscareers-gildan.icims.com"
- },
- {
-  "company": "Unavailable",
-  "type": "icims",
-  "token": "careers-ftidefense.icims.com"
- },
- {
-  "company": "GreenSky Administrative Services LLC",
-  "type": "icims",
-  "token": "careers-greensky.icims.com"
- },
- {
-  "company": "HireRight",
-  "type": "icims",
-  "token": "careers-hireright1.icims.com"
- },
- {
-  "company": "International Data Group",
-  "type": "icims",
-  "token": "idccareers-emea-idg.icims.com"
- },
- {
-  "company": "Integral Federal",
-  "type": "icims",
-  "token": "careers-integralfed.icims.com"
- },
- {
-  "company": "International Logic Systems, Inc.",
-  "type": "icims",
-  "token": "careers-intllogic.icims.com"
- },
- {
-  "company": "ISC2",
-  "type": "icims",
-  "token": "careers-isc2.icims.com"
- },
- {
-  "company": "Mercury Insurance Services, LLC",
-  "type": "icims",
-  "token": "careers-mercuryinsurance.icims.com"
- },
- {
-  "company": "Acuity",
-  "type": "icims",
-  "token": "careers-myacuity.icims.com"
- },
- {
-  "company": "Pact, Inc.",
-  "type": "icims",
-  "token": "careers-pactworld.icims.com"
- },
- {
-  "company": "Personify Health",
-  "type": "icims",
-  "token": "careers-personifyhealth.icims.com"
- },
- {
-  "company": "SK Life Science, Inc.",
-  "type": "icims",
-  "token": "careers-sklifescienceinc.icims.com"
- },
- {
-  "company": "steampunk",
-  "type": "icims",
-  "token": "careers-steampunk.icims.com"
- },
- {
-  "company": "StoneX",
-  "type": "icims",
-  "token": "careers-stonex.icims.com"
- },
- {
-  "company": "A.C. Coy",
-  "type": "icims",
-  "token": "careers-tier1.icims.com"
- },
- {
-  "company": "US Anesthesia Partners",
-  "type": "icims",
-  "token": "careers-usap.icims.com"
- },
- {
-  "company": "Arthur D. Little",
-  "type": "icims",
-  "token": "careers-adlittle.icims.com"
- },
- {
-  "company": "Milbank LLP",
-  "type": "icims",
-  "token": "careers-milbank.icims.com"
- },
- {
-  "company": "REI Systems",
-  "type": "icims",
-  "token": "careers-reisystems.icims.com"
- },
- {
-  "company": "Riverside Research Institute",
-  "type": "icims",
-  "token": "careers-riversideresearch.icims.com"
- },
- {
-  "company": "Tri City National Bank",
-  "type": "icims",
-  "token": "careers-tcnb.icims.com"
- },
- {
-  "company": "Teleperformance",
-  "type": "icims",
-  "token": "careers-teleperformance.icims.com"
- },
- {
-  "company": "Current Opportunities at Torys",
-  "type": "icims",
-  "token": "careers-torys.icims.com"
- },
- {
-  "company": "Amivero",
-  "type": "icims",
-  "token": "careers-amivero.icims.com"
- },
- {
-  "company": "ITT Inc.",
-  "type": "icims",
-  "token": "careersen-itt-inc.icims.com"
- },
- {
-  "company": "Menarini Group",
-  "type": "icims",
-  "token": "careers-menarinigroup.icims.com"
- },
- {
-  "company": "Applied Systems Canada",
-  "type": "icims",
-  "token": "canada-appliedsystems.icims.com"
- },
- {
-  "company": "Artemis Arc",
-  "type": "icims",
-  "token": "artemisarc-aptiveresources.icims.com"
- },
- {
-  "company": "Avison Young Canada",
-  "type": "icims",
-  "token": "canada-english-avisonyoung.icims.com"
- },
- {
-  "company": "Principal Financial Group",
-  "type": "icims",
-  "token": "careersmalaysiapam-principal.icims.com"
- },
- {
-  "company": "RealPage, Inc.",
-  "type": "icims",
-  "token": "careers-international-realpagepms.icims.com"
- },
- {
-  "company": "Streamline Technologies",
-  "type": "icims",
-  "token": "streamline-tech.icims.com"
- },
- {
-  "company": "The Cadmus Group, Inc.",
-  "type": "icims",
-  "token": "careers-cadmusgroup.icims.com"
- },
- {
-  "company": "BSC",
-  "type": "oracle",
-  "token": "ecge.fa.us2.oraclecloud.com/cx_1"
- },
- {
   "company": "Fa Eupt Saasfaprod1",
   "type": "oracle",
   "token": "fa-eupt-saasfaprod1.fa.ocs.oraclecloud.com/cx_1"
@@ -6450,11 +6170,6 @@
   "token": "icbpjb.fa.ocs.oraclecloud.com/lazardprofessionalcareers"
  },
  {
-  "company": "Mission Support & Test Services, LLC (MSTS)",
-  "type": "oracle",
-  "token": "ewij.fa.us8.oraclecloud.com/cx_1"
- },
- {
   "company": "Opus",
   "type": "oracle",
   "token": "iaaxiz.fa.ocs.oraclecloud.com/cx_1"
@@ -6463,11 +6178,6 @@
   "company": "eexs.fa.us2.oraclecloud.com",
   "type": "oracle",
   "token": "eexs.fa.us2.oraclecloud.com/cx_1"
- },
- {
-  "company": "Mission Support & Test Services",
-  "type": "oracle",
-  "token": "ewij.fa.us8.oraclecloud.com/cx_2"
  },
  {
   "company": "Blue Cross Blue Shield of Michigan",
@@ -6803,11 +6513,6 @@
   "company": "Judi Health",
   "type": "greenhouse",
   "token": "judihealth"
- },
- {
-  "company": "Charles Schwab",
-  "type": "icims",
-  "token": "career-schwab.icims.com"
  },
  {
   "company": "Cotality",
