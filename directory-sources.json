@@ -300,11 +300,6 @@
   "token": "doss"
  },
  {
-  "company": "Drata",
-  "type": "ashby",
-  "token": "drata"
- },
- {
   "company": "Droyd",
   "type": "ashby",
   "token": "droyd"
@@ -3330,11 +3325,6 @@
   "token": "erg"
  },
  {
-  "company": "Fanatee",
-  "type": "lever",
-  "token": "fanatee"
- },
- {
   "company": "Farfetch",
   "type": "lever",
   "token": "farfetch"
@@ -3653,11 +3643,6 @@
   "company": "vivenu GmbH",
   "type": "lever",
   "token": "vivenu"
- },
- {
-  "company": "Wealthfront",
-  "type": "lever",
-  "token": "wealthfront"
  },
  {
   "company": "Windfall",
@@ -6055,19 +6040,9 @@
   "token": "nclh.wd108.myworkdayjobs.com/nclh/ncl_shoreside_careers"
  },
  {
-  "company": "Pax8Inc",
-  "type": "workday",
-  "token": "pax8inc.wd12.myworkdayjobs.com/pax8inc/pax8careers"
- },
- {
   "company": "Dynata",
   "type": "workday",
   "token": "dynata.wd108.myworkdayjobs.com/dynata/careers"
- },
- {
-  "company": "Litera",
-  "type": "workday",
-  "token": "litera.wd12.myworkdayjobs.com/litera/litera_careers"
  },
  {
   "company": "Freseniusglobal (Linkedin)",
@@ -6095,11 +6070,6 @@
   "token": "hrhub.wd3.myworkdayjobs.com/hrhub/euronext_career_page"
  },
  {
-  "company": "Illuminate USA",
-  "type": "workday",
-  "token": "illuminateusa.wd503.myworkdayjobs.com/illuminateusa/illuminate_careers"
- },
- {
   "company": "ING",
   "type": "workday",
   "token": "ing.wd3.myworkdayjobs.com/ing/icsgblcor"
@@ -6115,11 +6085,6 @@
   "token": "kainos.wd3.myworkdayjobs.com/kainos/kainos"
  },
  {
-  "company": "KISS Beauty Group",
-  "type": "workday",
-  "token": "kissusa.wd12.myworkdayjobs.com/kissusa/kiss_careers_external"
- },
- {
   "company": "Livenation",
   "type": "workday",
   "token": "livenation.wd503.myworkdayjobs.com/livenation/lnexternalsite"
@@ -6130,11 +6095,6 @@
   "token": "mckesson.wd3.myworkdayjobs.com/mckesson/external_careers"
  },
  {
-  "company": "Management Sciences for Health (MSH)",
-  "type": "workday",
-  "token": "msh.wd503.myworkdayjobs.com/msh/external"
- },
- {
   "company": "Open",
   "type": "workday",
   "token": "open.wd103.myworkdayjobs.com/open/open"
@@ -6143,11 +6103,6 @@
   "company": "Propertyguru",
   "type": "workday",
   "token": "propertyguru.wd105.myworkdayjobs.com/propertyguru/propertyguru"
- },
- {
-  "company": "Radiancetech",
-  "type": "workday",
-  "token": "radiancetech.wd12.myworkdayjobs.com/radiancetech/radiance_external"
  },
  {
   "company": "RELX",
@@ -6575,11 +6530,6 @@
   "token": "kargo22"
  },
  {
-  "company": "mastercontrol",
-  "type": "greenhouse",
-  "token": "mastercontrol"
- },
- {
   "company": "mixtiles",
   "type": "greenhouse",
   "token": "mixtiles"
@@ -6665,24 +6615,9 @@
   "token": "desjardins.wd10.myworkdayjobs.com/desjardins/desjardins2"
  },
  {
-  "company": "Directsupply",
-  "type": "workday",
-  "token": "directsupply.wd501.myworkdayjobs.com/directsupply/direct-supply-careers"
- },
- {
-  "company": "Esswd",
-  "type": "workday",
-  "token": "esswd.wd501.myworkdayjobs.com/esswd/external"
- },
- {
   "company": "Groundswell",
   "type": "workday",
   "token": "groundswell.wd12.myworkdayjobs.com/groundswell/groundswell"
- },
- {
-  "company": "Starfish",
-  "type": "workday",
-  "token": "starfish.wd501.myworkdayjobs.com/starfish/careers"
  },
  {
   "company": "Tp",
