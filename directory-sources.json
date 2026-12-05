@@ -2615,11 +2615,6 @@
   "token": "profluent"
  },
  {
-  "company": "qualtrics",
-  "type": "greenhouse",
-  "token": "qualtrics"
- },
- {
   "company": "Quince",
   "type": "greenhouse",
   "token": "quince"
@@ -2778,11 +2773,6 @@
   "company": "Smartsheet",
   "type": "greenhouse",
   "token": "smartsheet"
- },
- {
-  "company": "SmithRx",
-  "type": "greenhouse",
-  "token": "smithrx"
  },
  {
   "company": "Snorkel AI",
@@ -3985,11 +3975,6 @@
   "token": "rwazi"
  },
  {
-  "company": "Sagetap",
-  "type": "ashby",
-  "token": "sagetap"
- },
- {
   "company": "Sapien",
   "type": "ashby",
   "token": "sapien"
@@ -4028,11 +4013,6 @@
   "company": "kos.ai",
   "type": "ashby",
   "token": "kos.ai"
- },
- {
-  "company": "Videa",
-  "type": "ashby",
-  "token": "videa.ai"
  },
  {
   "company": "Voltai",
@@ -6288,11 +6268,6 @@
   "company": "Desjardins",
   "type": "workday",
   "token": "desjardins.wd10.myworkdayjobs.com/desjardins/desjardins2"
- },
- {
-  "company": "Groundswell",
-  "type": "workday",
-  "token": "groundswell.wd12.myworkdayjobs.com/groundswell/groundswell"
  },
  {
   "company": "Tp",
