@@ -2855,11 +2855,6 @@
   "token": "taboola"
  },
  {
-  "company": "tactilemedical",
-  "type": "greenhouse",
-  "token": "tactilemedical"
- },
- {
   "company": "Tanius Technology",
   "type": "greenhouse",
   "token": "tanius"
@@ -3033,11 +3028,6 @@
   "company": "Valtech",
   "type": "greenhouse",
   "token": "valtech"
- },
- {
-  "company": "vantagescore",
-  "type": "greenhouse",
-  "token": "vantagescore"
  },
  {
   "company": "Vatic Labs",
@@ -3755,11 +3745,6 @@
   "token": "smartrent"
  },
  {
-  "company": "Sprinter",
-  "type": "greenhouse",
-  "token": "sprintersportses"
- },
- {
   "company": "Stack AV",
   "type": "greenhouse",
   "token": "stackav"
@@ -3833,11 +3818,6 @@
   "company": "Machinify",
   "type": "greenhouse",
   "token": "machinifyinc"
- },
- {
-  "company": "NYC Criminal Justice Agency",
-  "type": "greenhouse",
-  "token": "criminaljusticeagency"
  },
  {
   "company": "Proalpha Group",
@@ -6010,11 +5990,6 @@
   "token": "4flow.wd3.myworkdayjobs.com/4flow/4flow"
  },
  {
-  "company": "Aveva (ETAP Careers)",
-  "type": "workday",
-  "token": "aveva.wd3.myworkdayjobs.com/aveva/etap_careers"
- },
- {
   "company": "Avanade",
   "type": "workday",
   "token": "accenture.wd103.myworkdayjobs.com/accenture/avanadecareers"
@@ -6038,11 +6013,6 @@
   "company": "Galileo Global Education",
   "type": "workday",
   "token": "galileo.wd3.myworkdayjobs.com/galileo/galileo_career_site"
- },
- {
-  "company": "Helenoftroy",
-  "type": "workday",
-  "token": "helenoftroy.wd503.myworkdayjobs.com/helenoftroy/main_hot"
  },
  {
   "company": "Euronext",
@@ -6173,11 +6143,6 @@
   "company": "Opus",
   "type": "oracle",
   "token": "iaaxiz.fa.ocs.oraclecloud.com/cx_1"
- },
- {
-  "company": "eexs.fa.us2.oraclecloud.com",
-  "type": "oracle",
-  "token": "eexs.fa.us2.oraclecloud.com/cx_1"
  },
  {
   "company": "Blue Cross Blue Shield of Michigan",
@@ -6333,11 +6298,6 @@
   "company": "Tp",
   "type": "workday",
   "token": "tp.wd107.myworkdayjobs.com/tp/tp-icap"
- },
- {
-  "company": "Verizon",
-  "type": "workday",
-  "token": "verizon.wd12.myworkdayjobs.com/verizon/verizon-careers"
  },
  {
   "company": "applytopopulate",
