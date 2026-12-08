@@ -2085,11 +2085,6 @@
   "token": "globalizationpartners"
  },
  {
-  "company": "Gravity",
-  "type": "greenhouse",
-  "token": "gravity"
- },
- {
   "company": "Greenhouse",
   "type": "greenhouse",
   "token": "greenhouse"
@@ -2838,11 +2833,6 @@
   "company": "suvoda",
   "type": "greenhouse",
   "token": "suvoda"
- },
- {
-  "company": "taboola",
-  "type": "greenhouse",
-  "token": "taboola"
  },
  {
   "company": "Tanius Technology",
@@ -4775,11 +4765,6 @@
   "token": "bearingpointnetherlands"
  },
  {
-  "company": "CA Business Digital",
-  "type": "teamtailor",
-  "token": "cabusinessdigital"
- },
- {
   "company": "Codento",
   "type": "teamtailor",
   "token": "codento"
@@ -4855,11 +4840,6 @@
   "token": "graviteetopcoltd"
  },
  {
-  "company": "group one DE",
-  "type": "teamtailor",
-  "token": "grouponede"
- },
- {
   "company": "Hiire",
   "type": "teamtailor",
   "token": "hiire"
@@ -4883,11 +4863,6 @@
   "company": "Innovamat",
   "type": "teamtailor",
   "token": "innovamat"
- },
- {
-  "company": "Herold",
-  "type": "teamtailor",
-  "token": "heroldat"
  },
  {
   "company": "Kernel Wealth",
@@ -5073,11 +5048,6 @@
   "company": "Vidoori",
   "type": "teamtailor",
   "token": "vidoori"
- },
- {
-  "company": "Visma",
-  "type": "teamtailor",
-  "token": "vismacc"
  },
  {
   "company": "Vitrolife Group",
