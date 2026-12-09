@@ -485,11 +485,6 @@
   "token": "hinge-health"
  },
  {
-  "company": "HockeyStack",
-  "type": "ashby",
-  "token": "hockeystack"
- },
- {
   "company": "Hyperbolic Labs",
   "type": "ashby",
   "token": "hyperbolic"
@@ -1723,11 +1718,6 @@
   "company": "Crexi",
   "type": "greenhouse",
   "token": "crexi"
- },
- {
-  "company": "Cribl",
-  "type": "greenhouse",
-  "token": "cribl"
  },
  {
   "company": "Cross River",
@@ -4590,11 +4580,6 @@
   "token": "nuview"
  },
  {
-  "company": "Seventh Dimension",
-  "type": "breezy",
-  "token": "seventh-dimension"
- },
- {
   "company": "ODC - SmartMessage",
   "type": "breezy",
   "token": "smartmessage"
@@ -5245,11 +5230,6 @@
   "token": "bronco-ai"
  },
  {
-  "company": "Button",
-  "type": "rippling",
-  "token": "button"
- },
- {
   "company": "Concept Plus",
   "type": "rippling",
   "token": "conceptplus"
@@ -5273,11 +5253,6 @@
   "company": "Gridsight",
   "type": "rippling",
   "token": "gridsight"
- },
- {
-  "company": "Harbor Compliance",
-  "type": "rippling",
-  "token": "harborcompliance"
  },
  {
   "company": "InVita Healthcare Technologies",
@@ -6020,19 +5995,9 @@
   "token": "fa-etlq-saasfaprod1.fa.ocs.oraclecloud.com/cx_1"
  },
  {
-  "company": "adaptivebiotechnologies",
-  "type": "greenhouse",
-  "token": "adaptivebiotechnologies"
- },
- {
   "company": "avathon",
   "type": "greenhouse",
   "token": "avathon"
- },
- {
-  "company": "billtrust",
-  "type": "greenhouse",
-  "token": "billtrust"
  },
  {
   "company": "careportalinc",
