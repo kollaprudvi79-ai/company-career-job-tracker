@@ -160,11 +160,6 @@
   "token": "build-ai"
  },
  {
-  "company": "Camber",
-  "type": "ashby",
-  "token": "camber"
- },
- {
   "company": "Candid Health",
   "type": "ashby",
   "token": "candidhealth"
@@ -213,11 +208,6 @@
   "company": "CodeRabbit",
   "type": "ashby",
   "token": "coderabbit"
- },
- {
-  "company": "Coframe",
-  "type": "ashby",
-  "token": "coframe"
  },
  {
   "company": "Collective",
@@ -2215,11 +2205,6 @@
   "token": "k2spacecorporation"
  },
  {
-  "company": "Keeper Security",
-  "type": "greenhouse",
-  "token": "keepersecurity"
- },
- {
   "company": "klaviyo",
   "type": "greenhouse",
   "token": "klaviyo"
@@ -3135,11 +3120,6 @@
   "token": "airtm"
  },
  {
-  "company": "Ajax Systems",
-  "type": "lever",
-  "token": "ajax"
- },
- {
   "company": "AnaVation",
   "type": "lever",
   "token": "anavationllc"
@@ -3403,11 +3383,6 @@
   "company": "Parallel Wireless",
   "type": "lever",
   "token": "parallelwireless"
- },
- {
-  "company": "Penumbra",
-  "type": "lever",
-  "token": "penumbrainc"
  },
  {
   "company": "Pickle Robot Company",
