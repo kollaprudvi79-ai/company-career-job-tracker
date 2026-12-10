@@ -990,11 +990,6 @@
   "token": "sent"
  },
  {
-  "company": "Sequence",
-  "type": "ashby",
-  "token": "sequence"
- },
- {
   "company": "Serve Robotics",
   "type": "ashby",
   "token": "serverobotics"
@@ -3500,11 +3495,6 @@
   "token": "spear-ai"
  },
  {
-  "company": "Spotify",
-  "type": "lever",
-  "token": "spotify"
- },
- {
   "company": "Spry Methods",
   "type": "lever",
   "token": "sprymethods"
@@ -3823,11 +3813,6 @@
   "company": "Human Archive",
   "type": "ashby",
   "token": "humanarchive"
- },
- {
-  "company": "Human Computer Lab",
-  "type": "ashby",
-  "token": "human-computer-lab"
  },
  {
   "company": "Inworld",
