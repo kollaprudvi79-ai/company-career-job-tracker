@@ -1350,11 +1350,6 @@
   "token": "alvys"
  },
  {
-  "company": "Anaplan",
-  "type": "greenhouse",
-  "token": "anaplan"
- },
- {
   "company": "Anteris Technologies",
   "type": "greenhouse",
   "token": "anteristech"
@@ -2385,11 +2380,6 @@
   "token": "nebius"
  },
  {
-  "company": "netbrain",
-  "type": "greenhouse",
-  "token": "netbrain"
- },
- {
   "company": "NetDocuments",
   "type": "greenhouse",
   "token": "netdocuments"
@@ -3168,11 +3158,6 @@
   "company": "Brillio",
   "type": "lever",
   "token": "brillio-2"
- },
- {
-  "company": "CampusWorks, Inc.",
-  "type": "lever",
-  "token": "campusworksinc"
  },
  {
   "company": "Circadia Health",
@@ -4620,11 +4605,6 @@
   "token": "adveez"
  },
  {
-  "company": "Appsilon",
-  "type": "teamtailor",
-  "token": "appsilon-1739358905"
- },
- {
   "company": "Azqore SA",
   "type": "teamtailor",
   "token": "azqoresa"
@@ -5625,11 +5605,6 @@
   "token": "scene"
  },
  {
-  "company": "Seagull Software",
-  "type": "jazzhr",
-  "token": "seagullscientific"
- },
- {
   "company": "simisinc",
   "type": "jazzhr",
   "token": "simisinc"
@@ -6208,11 +6183,6 @@
   "company": "sentinelgroup",
   "type": "jazzhr",
   "token": "sentinelgroup"
- },
- {
-  "company": "General Intuition",
-  "type": "ashby",
-  "token": "generalintuition-medal"
  },
  {
   "company": "LiveRamp",
