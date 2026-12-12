@@ -50,11 +50,6 @@
   "token": "alohi"
  },
  {
-  "company": "Antares",
-  "type": "ashby",
-  "token": "antares"
- },
- {
   "company": "Apiphany",
   "type": "ashby",
   "token": "apiphany"
@@ -473,11 +468,6 @@
   "company": "Hinge Health",
   "type": "ashby",
   "token": "hinge-health"
- },
- {
-  "company": "Hyperbolic Labs",
-  "type": "ashby",
-  "token": "hyperbolic"
  },
  {
   "company": "Hyperbound",
@@ -3635,11 +3625,6 @@
   "token": "bluefishai"
  },
  {
-  "company": "GCM Grosvenor",
-  "type": "greenhouse",
-  "token": "gcmgrosvenor"
- },
- {
   "company": "Lynx Analytics",
   "type": "greenhouse",
   "token": "lynxanalytics"
@@ -4168,11 +4153,6 @@
   "company": "Tiger Analytics Inc.",
   "type": "workable",
   "token": "tiger-analytics"
- },
- {
-  "company": "TOMORROW HIRE",
-  "type": "workable",
-  "token": "tomorrow-hire"
  },
  {
   "company": "Two95 International Inc.",
@@ -4715,11 +4695,6 @@
   "token": "innovamat"
  },
  {
-  "company": "Kernel Wealth",
-  "type": "teamtailor",
-  "token": "kernel"
- },
- {
   "company": "knowmad mood",
   "type": "teamtailor",
   "token": "knowmadmood"
@@ -4993,11 +4968,6 @@
   "company": "Lnds",
   "type": "personio",
   "token": "lnds"
- },
- {
-  "company": "Metycle",
-  "type": "personio",
-  "token": "metycle"
  },
  {
   "company": "Mm Software",
@@ -5703,11 +5673,6 @@
   "company": "Zotec Partners",
   "type": "jazzhr",
   "token": "zotecpartners"
- },
- {
-  "company": "GCyber",
-  "type": "jazzhr",
-  "token": "cyber"
  },
  {
   "company": "Data Society",
