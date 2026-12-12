@@ -760,11 +760,6 @@
   "token": "parker"
  },
  {
-  "company": "Payabli",
-  "type": "ashby",
-  "token": "payabli"
- },
- {
   "company": "PeopleLoop",
   "type": "ashby",
   "token": "peopleloop"
@@ -5185,11 +5180,6 @@
   "token": "momentumcareers"
  },
  {
-  "company": "Obie",
-  "type": "rippling",
-  "token": "obie"
- },
- {
   "company": "OneScreen",
   "type": "rippling",
   "token": "onescreenai"
@@ -5233,11 +5223,6 @@
   "company": "Tavern Research",
   "type": "rippling",
   "token": "tavernresearch"
- },
- {
-  "company": "Vouch, Inc",
-  "type": "rippling",
-  "token": "vouch-inc"
  },
  {
   "company": "Zadentech",
@@ -5440,11 +5425,6 @@
   "token": "geologinternationalbvnl817417813b01"
  },
  {
-  "company": "Geo Owl",
-  "type": "jazzhr",
-  "token": "geoowl"
- },
- {
   "company": "GliaCell Technologies",
   "type": "jazzhr",
   "token": "gliacelltechnologies"
@@ -5643,11 +5623,6 @@
   "company": "VivSoft Technologies",
   "type": "jazzhr",
   "token": "vivsofttechnologiesfa"
- },
- {
-  "company": "watu",
-  "type": "jazzhr",
-  "token": "watu"
  },
  {
   "company": "West 4th Strategy",
@@ -6080,11 +6055,6 @@
   "token": "mcn"
  },
  {
-  "company": "medvet",
-  "type": "jobvite",
-  "token": "medvet"
- },
- {
   "company": "ness",
   "type": "jobvite",
   "token": "ness"
@@ -6183,11 +6153,6 @@
   "company": "Confido",
   "type": "ashby",
   "token": "confido"
- },
- {
-  "company": "Cotality",
-  "type": "workday",
-  "token": "cotality.wd115.myworkdayjobs.com/cotality/acq"
  },
  {
   "company": "Cerebras Systems",
