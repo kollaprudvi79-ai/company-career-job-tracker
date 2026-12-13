@@ -5740,11 +5740,6 @@
   "token": "hrhub.wd3.myworkdayjobs.com/hrhub/euronext_career_page"
  },
  {
-  "company": "ING",
-  "type": "workday",
-  "token": "ing.wd3.myworkdayjobs.com/ing/icsgblcor"
- },
- {
   "company": "Webtravelgroup",
   "type": "workday",
   "token": "webtravelgroup.wd103.myworkdayjobs.com/webtravelgroup/webbeds_jobs"
