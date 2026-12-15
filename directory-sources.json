@@ -4445,11 +4445,6 @@
   "token": "cronoseuropa"
  },
  {
-  "company": "Everstar",
-  "type": "breezy",
-  "token": "everstar"
- },
- {
   "company": "Genesis",
   "type": "breezy",
   "token": "gen-tech"
@@ -4843,11 +4838,6 @@
   "company": "Talentwelove",
   "type": "teamtailor",
   "token": "twlglobalservicessrl"
- },
- {
-  "company": "Telenor",
-  "type": "teamtailor",
-  "token": "telenorsharedservices"
  },
  {
   "company": "Twoday Finland",
