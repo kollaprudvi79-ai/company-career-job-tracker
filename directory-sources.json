@@ -660,11 +660,6 @@
   "token": "montecarlodata"
  },
  {
-  "company": "Mysten Labs",
-  "type": "ashby",
-  "token": "mystenlabs"
- },
- {
   "company": "Nash",
   "type": "ashby",
   "token": "nash"
@@ -708,11 +703,6 @@
   "company": "Nubank",
   "type": "ashby",
   "token": "nubank"
- },
- {
-  "company": "Nudge",
-  "type": "ashby",
-  "token": "nudge"
  },
  {
   "company": "Observable Space",
@@ -1165,11 +1155,6 @@
   "token": "vesta"
  },
  {
-  "company": "Virta Health",
-  "type": "ashby",
-  "token": "virtahealth"
- },
- {
   "company": "Vola Dynamics",
   "type": "ashby",
   "token": "voladynamics"
@@ -1263,11 +1248,6 @@
   "company": "ABBYY",
   "type": "greenhouse",
   "token": "abbyy"
- },
- {
-  "company": "Able",
-  "type": "greenhouse",
-  "token": "able"
  },
  {
   "company": "Adyen",
@@ -2490,11 +2470,6 @@
   "token": "phizenix"
  },
  {
-  "company": "Picnic Delivery",
-  "type": "greenhouse",
-  "token": "try-picnic"
- },
- {
   "company": "pinterest",
   "type": "greenhouse",
   "token": "pinterest"
@@ -2638,11 +2613,6 @@
   "company": "serhant",
   "type": "greenhouse",
   "token": "serhant"
- },
- {
-  "company": "Setpoint",
-  "type": "greenhouse",
-  "token": "setpoint"
  },
  {
   "company": "Sezzle",
@@ -2948,11 +2918,6 @@
   "company": "Virtu Financial",
   "type": "greenhouse",
   "token": "virtu"
- },
- {
-  "company": "VTEX",
-  "type": "greenhouse",
-  "token": "vtex"
  },
  {
   "company": "Wargaming",
@@ -4055,11 +4020,6 @@
   "token": "pavago"
  },
  {
-  "company": "Pereview Software",
-  "type": "workable",
-  "token": "pereview-software"
- },
- {
   "company": "Pierce Technology Corp",
   "type": "workable",
   "token": "pierce"
@@ -4255,11 +4215,6 @@
   "token": "publicgroup"
  },
  {
-  "company": "AUBAY S.A.",
-  "type": "recruitee",
-  "token": "aubay"
- },
- {
   "company": "About Objects",
   "type": "recruitee",
   "token": "aboutobjects"
@@ -4368,11 +4323,6 @@
   "company": "Parte NV",
   "type": "recruitee",
   "token": "partejobs"
- },
- {
-  "company": "Resourceful Talent Group",
-  "type": "recruitee",
-  "token": "resourcefultalentgroup"
  },
  {
   "company": "Suspicious Antwerp",
@@ -4488,11 +4438,6 @@
   "company": "NucleusTeq",
   "type": "breezy",
   "token": "nucleusteq"
- },
- {
-  "company": "NuView Analytics",
-  "type": "breezy",
-  "token": "nuview"
  },
  {
   "company": "ODC - SmartMessage",
@@ -4813,11 +4758,6 @@
   "company": "TechSeed",
   "type": "teamtailor",
   "token": "techseed"
- },
- {
-  "company": "Avarda Group",
-  "type": "teamtailor",
-  "token": "tfbank"
  },
  {
   "company": "The Ardonagh Group",
@@ -5825,11 +5765,6 @@
   "token": "trinitylifesciences.wd108.myworkdayjobs.com/trinitylifesciences/trinity"
  },
  {
-  "company": "Fa Eupt Saasfaprod1",
-  "type": "oracle",
-  "token": "fa-eupt-saasfaprod1.fa.ocs.oraclecloud.com/cx_1"
- },
- {
   "company": "Fa Ewkd Dev1 Saasfaprod1",
   "type": "oracle",
   "token": "fa-ewkd-dev1-saasfaprod1.fa.ocs.oraclecloud.com/usf"
@@ -5930,11 +5865,6 @@
   "token": "ssreferrals"
  },
  {
-  "company": "taxreliefadvocates",
-  "type": "greenhouse",
-  "token": "taxreliefadvocates"
- },
- {
   "company": "tifin",
   "type": "greenhouse",
   "token": "tifin"
@@ -6013,11 +5943,6 @@
   "company": "drillinginfo",
   "type": "jobvite",
   "token": "drillinginfo"
- },
- {
-  "company": "encompass-supply-chain-solutions-inc",
-  "type": "jobvite",
-  "token": "encompass-supply-chain-solutions-inc"
  },
  {
   "company": "evolvconsulting",
