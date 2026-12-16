@@ -225,11 +225,6 @@
   "token": "constructor"
  },
  {
-  "company": "Counsel Health",
-  "type": "ashby",
-  "token": "counsel"
- },
- {
   "company": "Credit Genie",
   "type": "ashby",
   "token": "creditgenie"
@@ -1960,11 +1955,6 @@
   "token": "foratravel"
  },
  {
-  "company": "Formation Bio",
-  "type": "greenhouse",
-  "token": "formationbio"
- },
- {
   "company": "Future",
   "type": "greenhouse",
   "token": "future"
@@ -1998,11 +1988,6 @@
   "company": "GoFundMe",
   "type": "greenhouse",
   "token": "gofundme"
- },
- {
-  "company": "Goodway Group",
-  "type": "greenhouse",
-  "token": "goodwaygroup"
  },
  {
   "company": "Gotion, Inc.",
@@ -2970,11 +2955,6 @@
   "token": "wrike"
  },
  {
-  "company": "Xaira Therapeutics",
-  "type": "greenhouse",
-  "token": "xairatherapeutics"
- },
- {
   "company": "xdesign",
   "type": "greenhouse",
   "token": "xdesign"
@@ -3325,11 +3305,6 @@
   "token": "picklerobot"
  },
  {
-  "company": "Pivotal",
-  "type": "lever",
-  "token": "pivotal"
- },
- {
   "company": "Planet Technologies",
   "type": "lever",
   "token": "planettechnologies"
@@ -3418,16 +3393,6 @@
   "company": "Tendo",
   "type": "lever",
   "token": "tendo"
- },
- {
-  "company": "The Athletic Media Company",
-  "type": "lever",
-  "token": "theathletic"
- },
- {
-  "company": "Total Expert",
-  "type": "lever",
-  "token": "totalexpert"
  },
  {
   "company": "Trial Library",
@@ -3658,11 +3623,6 @@
   "company": "Coinbase",
   "type": "greenhouse",
   "token": "coinbase"
- },
- {
-  "company": "B2spin",
-  "type": "ashby",
-  "token": "b2spin"
  },
  {
   "company": "E Source",
@@ -4580,11 +4540,6 @@
   "token": "fbs"
  },
  {
-  "company": "GBST",
-  "type": "teamtailor",
-  "token": "gbst"
- },
- {
   "company": "GECI Int.",
   "type": "teamtailor",
   "token": "groupeeolen-1721751826"
@@ -4858,11 +4813,6 @@
   "company": "Eraneos",
   "type": "personio",
   "token": "eraneos"
- },
- {
-  "company": "Europ Assistance",
-  "type": "personio",
-  "token": "europ-assistance"
  },
  {
   "company": "Exmox",
@@ -5140,11 +5090,6 @@
   "token": "sparq"
  },
  {
-  "company": "Stark Carpet Corp",
-  "type": "rippling",
-  "token": "stark-carpet-corp"
- },
- {
   "company": "Swoop",
   "type": "rippling",
   "token": "swoopishiring"
@@ -5203,11 +5148,6 @@
   "company": "Always Marketing Malaysia Sdn Bhd",
   "type": "jazzhr",
   "token": "alwaysmkt"
- },
- {
-  "company": "Analytica",
-  "type": "jazzhr",
-  "token": "analyticallc"
  },
  {
   "company": "Anika Systems",
