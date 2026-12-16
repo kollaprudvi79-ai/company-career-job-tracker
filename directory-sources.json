@@ -2595,11 +2595,6 @@
   "token": "seatgeek"
  },
  {
-  "company": "serhant",
-  "type": "greenhouse",
-  "token": "serhant"
- },
- {
   "company": "Sezzle",
   "type": "greenhouse",
   "token": "sezzle"
@@ -3253,11 +3248,6 @@
   "company": "Massive Rocket",
   "type": "lever",
   "token": "massive-rocket"
- },
- {
-  "company": "Matillion",
-  "type": "lever",
-  "token": "matillion"
  },
  {
   "company": "MERU",
@@ -4960,11 +4950,6 @@
   "token": "onlineriver"
  },
  {
-  "company": "Somerset Bridge Group",
-  "type": "pinpoint",
-  "token": "sbgl"
- },
- {
   "company": "Tabby",
   "type": "pinpoint",
   "token": "tabby"
@@ -5623,11 +5608,6 @@
   "company": "Livenation",
   "type": "workday",
   "token": "livenation.wd503.myworkdayjobs.com/livenation/lnexternalsite"
- },
- {
-  "company": "McKesson",
-  "type": "workday",
-  "token": "mckesson.wd3.myworkdayjobs.com/mckesson/external_careers"
  },
  {
   "company": "Open",
