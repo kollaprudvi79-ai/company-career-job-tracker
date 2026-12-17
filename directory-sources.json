@@ -955,11 +955,6 @@
   "token": "serverobotics"
  },
  {
-  "company": "Shapr3D",
-  "type": "ashby",
-  "token": "shapr3d"
- },
- {
   "company": "Shepherd",
   "type": "ashby",
   "token": "shepherd"
@@ -973,11 +968,6 @@
   "company": "Sift",
   "type": "ashby",
   "token": "sift"
- },
- {
-  "company": "SKELAR",
-  "type": "ashby",
-  "token": "skelar"
  },
  {
   "company": "Skydio",
@@ -2483,11 +2473,6 @@
   "company": "redventures",
   "type": "greenhouse",
   "token": "redventures"
- },
- {
-  "company": "Rewards Network",
-  "type": "greenhouse",
-  "token": "rewardsnetwork"
  },
  {
   "company": "rightwayhealthcare",
@@ -4725,11 +4710,6 @@
   "token": "hyntelo"
  },
  {
-  "company": "Ilias Solutions",
-  "type": "personio",
-  "token": "ilias-solutions"
- },
- {
   "company": "Iun",
   "type": "personio",
   "token": "iun"
@@ -5663,11 +5643,6 @@
   "company": "tifin",
   "type": "greenhouse",
   "token": "tifin"
- },
- {
-  "company": "triplelift",
-  "type": "greenhouse",
-  "token": "triplelift"
  },
  {
   "company": "viaduct",
