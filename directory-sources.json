@@ -5390,11 +5390,6 @@
   "token": "xenithsolutions"
  },
  {
-  "company": "ZALORA SOUTH EAST ASIA PTE LTD",
-  "type": "jazzhr",
-  "token": "zalora"
- },
- {
   "company": "Zotec Partners",
   "type": "jazzhr",
   "token": "zotecpartners"
@@ -5498,11 +5493,6 @@
   "company": "Kainos",
   "type": "workday",
   "token": "kainos.wd3.myworkdayjobs.com/kainos/kainos"
- },
- {
-  "company": "Livenation",
-  "type": "workday",
-  "token": "livenation.wd503.myworkdayjobs.com/livenation/lnexternalsite"
  },
  {
   "company": "Open",
