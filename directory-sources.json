@@ -1415,11 +1415,6 @@
   "token": "axios"
  },
  {
-  "company": "Axon",
-  "type": "greenhouse",
-  "token": "axon"
- },
- {
   "company": "Aya Healthcare",
   "type": "greenhouse",
   "token": "ayahealthcare"
@@ -1518,11 +1513,6 @@
   "company": "Cadwell",
   "type": "greenhouse",
   "token": "cadwell"
- },
- {
-  "company": "Capco",
-  "type": "greenhouse",
-  "token": "capco"
  },
  {
   "company": "Capital on Tap",
@@ -1678,11 +1668,6 @@
   "company": "Current",
   "type": "greenhouse",
   "token": "current81"
- },
- {
-  "company": "Databricks",
-  "type": "greenhouse",
-  "token": "databricks"
  },
  {
   "company": "DataCamp",
@@ -1895,11 +1880,6 @@
   "token": "fanaticsinc"
  },
  {
-  "company": "FanDuel",
-  "type": "greenhouse",
-  "token": "fanduel"
- },
- {
   "company": "Farther",
   "type": "greenhouse",
   "token": "fartherfinance"
@@ -2083,11 +2063,6 @@
   "company": "Impact.com",
   "type": "greenhouse",
   "token": "impact"
- },
- {
-  "company": "INFUSE",
-  "type": "greenhouse",
-  "token": "infuse"
  },
  {
   "company": "InMobi",
@@ -2300,11 +2275,6 @@
   "token": "mitratech"
  },
  {
-  "company": "mongodb",
-  "type": "greenhouse",
-  "token": "mongodb"
- },
- {
   "company": "monks",
   "type": "greenhouse",
   "token": "monks"
@@ -2323,11 +2293,6 @@
   "company": "Naughty Dog",
   "type": "greenhouse",
   "token": "naughtydog"
- },
- {
-  "company": "Nebius",
-  "type": "greenhouse",
-  "token": "nebius"
  },
  {
   "company": "NetDocuments",
@@ -2455,11 +2420,6 @@
   "token": "phizenix"
  },
  {
-  "company": "pinterest",
-  "type": "greenhouse",
-  "token": "pinterest"
- },
- {
   "company": "Planet",
   "type": "greenhouse",
   "token": "planetlabs"
@@ -2520,11 +2480,6 @@
   "token": "recordedfuture"
  },
  {
-  "company": "Reddit",
-  "type": "greenhouse",
-  "token": "reddit"
- },
- {
   "company": "redventures",
   "type": "greenhouse",
   "token": "redventures"
@@ -2558,11 +2513,6 @@
   "company": "Robinhood",
   "type": "greenhouse",
   "token": "robinhood"
- },
- {
-  "company": "roblox",
-  "type": "greenhouse",
-  "token": "roblox"
  },
  {
   "company": "robotsandpencils",
@@ -2655,11 +2605,6 @@
   "token": "solutions"
  },
  {
-  "company": "Sonatus",
-  "type": "greenhouse",
-  "token": "sonatus"
- },
- {
   "company": "splice",
   "type": "greenhouse",
   "token": "splice"
@@ -2683,11 +2628,6 @@
   "company": "stone",
   "type": "greenhouse",
   "token": "stone"
- },
- {
-  "company": "Stripe",
-  "type": "greenhouse",
-  "token": "stripe"
  },
  {
   "company": "Striveworks",
@@ -2805,11 +2745,6 @@
   "token": "tripactions"
  },
  {
-  "company": "Tripledot Studios",
-  "type": "greenhouse",
-  "token": "tripledotstudios"
- },
- {
   "company": "Truveta",
   "type": "greenhouse",
   "token": "truveta"
@@ -2903,11 +2838,6 @@
   "company": "Wargaming",
   "type": "greenhouse",
   "token": "wargamingen"
- },
- {
-  "company": "waymo",
-  "type": "greenhouse",
-  "token": "waymo"
  },
  {
   "company": "westmonroe4",
@@ -3140,11 +3070,6 @@
   "token": "field-ai"
  },
  {
-  "company": "Flynn Group of Companies",
-  "type": "lever",
-  "token": "flynncompanies"
- },
- {
   "company": "Foxit",
   "type": "lever",
   "token": "foxitsoftware"
@@ -3173,11 +3098,6 @@
   "company": "H1",
   "type": "lever",
   "token": "h1"
- },
- {
-  "company": "HASI",
-  "type": "lever",
-  "token": "hasi"
  },
  {
   "company": "Hive",
@@ -3610,11 +3530,6 @@
   "token": "aircallioinc"
  },
  {
-  "company": "Coinbase",
-  "type": "greenhouse",
-  "token": "coinbase"
- },
- {
   "company": "E Source",
   "type": "ashby",
   "token": "e-source"
@@ -3855,11 +3770,6 @@
   "token": "claritasrx"
  },
  {
-  "company": "Common App",
-  "type": "workable",
-  "token": "commonapp"
- },
- {
   "company": "CoverGo",
   "type": "workable",
   "token": "covergo"
@@ -3923,11 +3833,6 @@
   "company": "Liberum",
   "type": "workable",
   "token": "liberum"
- },
- {
-  "company": "Metova",
-  "type": "workable",
-  "token": "metova"
  },
  {
   "company": "Mindera",
@@ -5310,11 +5215,6 @@
   "token": "infinitive"
  },
  {
-  "company": "Inside Out Hiring",
-  "type": "jazzhr",
-  "token": "insideouthiring"
- },
- {
   "company": "Interchecks",
   "type": "jazzhr",
   "token": "interchecks"
@@ -5713,16 +5613,6 @@
   "company": "avathon",
   "type": "greenhouse",
   "token": "avathon"
- },
- {
-  "company": "careportalinc",
-  "type": "greenhouse",
-  "token": "careportalinc"
- },
- {
-  "company": "coupanginternal",
-  "type": "greenhouse",
-  "token": "coupanginternal"
  },
  {
   "company": "ebury",
