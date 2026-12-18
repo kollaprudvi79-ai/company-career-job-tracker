@@ -205,11 +205,6 @@
   "token": "coderabbit"
  },
  {
-  "company": "Collective",
-  "type": "ashby",
-  "token": "collective"
- },
- {
   "company": "Composio",
   "type": "ashby",
   "token": "composio"
@@ -4528,11 +4523,6 @@
   "company": "SD Worx Group",
   "type": "teamtailor",
   "token": "sdworxgroup"
- },
- {
-  "company": "Securitas",
-  "type": "teamtailor",
-  "token": "securitas"
  },
  {
   "company": "SOFTSWISS",
