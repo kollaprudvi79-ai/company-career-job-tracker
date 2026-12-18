@@ -1650,11 +1650,6 @@
   "token": "crunchyroll"
  },
  {
-  "company": "CTC Lateral - Website & LinkedIn",
-  "type": "greenhouse",
-  "token": "chicagotrading"
- },
- {
   "company": "Current",
   "type": "greenhouse",
   "token": "current81"
@@ -3400,11 +3395,6 @@
   "token": "capitalbank"
  },
  {
-  "company": "Carri\u00e8res Broadsign",
-  "type": "greenhouse",
-  "token": "broadsignfr"
- },
- {
   "company": "ClinChoice",
   "type": "greenhouse",
   "token": "clinchoice"
@@ -3528,11 +3518,6 @@
   "company": "Empirical",
   "type": "ashby",
   "token": "empirical"
- },
- {
-  "company": "ePayPolicy",
-  "type": "ashby",
-  "token": "epay-policy"
  },
  {
   "company": "AGI, Inc.",
@@ -3823,11 +3808,6 @@
   "company": "Mindera",
   "type": "workable",
   "token": "minderacraft"
- },
- {
-  "company": "Mindex",
-  "type": "workable",
-  "token": "mindex"
  },
  {
   "company": "MMDSmart Ltd",
@@ -5123,11 +5103,6 @@
   "company": "DT Professional Services",
   "type": "jazzhr",
   "token": "dtprosusa"
- },
- {
-  "company": "elucid",
-  "type": "jazzhr",
-  "token": "elucid"
  },
  {
   "company": "Eterniti",
