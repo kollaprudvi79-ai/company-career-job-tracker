@@ -2080,11 +2080,6 @@
   "token": "iterativehealth"
  },
  {
-  "company": "Ivanti",
-  "type": "greenhouse",
-  "token": "a3c41b8b71eff8c4"
- },
- {
   "company": "Jane Street",
   "type": "greenhouse",
   "token": "janestreet"
@@ -5265,11 +5260,6 @@
   "token": "simisinc"
  },
  {
-  "company": "Slate Technologies",
-  "type": "jazzhr",
-  "token": "slatetechnologies"
- },
- {
   "company": "Smadex SLU",
   "type": "jazzhr",
   "token": "smadexslu"
@@ -5365,11 +5355,6 @@
   "token": "double-negative-visual-effects"
  },
  {
-  "company": "Enverus",
-  "type": "jobvite",
-  "token": "enverus"
- },
- {
   "company": "Altamira Technologies Corp.",
   "type": "jobvite",
   "token": "altamiracorps"
@@ -5433,11 +5418,6 @@
   "company": "Galileo Global Education",
   "type": "workday",
   "token": "galileo.wd3.myworkdayjobs.com/galileo/galileo_career_site"
- },
- {
-  "company": "Euronext",
-  "type": "workday",
-  "token": "hrhub.wd3.myworkdayjobs.com/hrhub/euronext_career_page"
  },
  {
   "company": "Webtravelgroup",
@@ -5683,11 +5663,6 @@
   "company": "braviumconsulting",
   "type": "jobvite",
   "token": "braviumconsulting"
- },
- {
-  "company": "drillinginfo",
-  "type": "jobvite",
-  "token": "drillinginfo"
  },
  {
   "company": "evolvconsulting",
