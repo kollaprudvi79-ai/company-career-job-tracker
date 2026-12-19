@@ -55,11 +55,6 @@
   "token": "apiphany"
  },
  {
-  "company": "Arcade",
-  "type": "ashby",
-  "token": "arcade-ai"
- },
- {
   "company": "Arena Intelligence, Inc.",
   "type": "ashby",
   "token": "arena"
@@ -1408,11 +1403,6 @@
   "company": "Bandwidth",
   "type": "greenhouse",
   "token": "bandwidth"
- },
- {
-  "company": "Banyan Software",
-  "type": "greenhouse",
-  "token": "banyansoftware"
  },
  {
   "company": "BCC-NIH",
@@ -5078,11 +5068,6 @@
   "company": "datamaticstechnologies",
   "type": "jazzhr",
   "token": "datamaticstechnologies"
- },
- {
-  "company": "DRT Strategies, Inc.",
-  "type": "jazzhr",
-  "token": "drtstrategies"
  },
  {
   "company": "DT Professional Services",
